@@ -1,3 +1,5 @@
+[![assignment-test](https://github.com/ymannisseri/aeld-assignment-1/actions/workflows/github-actions.yml/badge.svg)](https://github.com/ymannisseri/aeld-assignment-1/actions/workflows/github-actions.yml)
+
 # aesd-assignments
 This repo contains public starter source code, scripts, and documentation for Advanced Embedded Software Development (ECEN-5713) and Advanced Embedded Linux Development assignments University of Colorado, Boulder.
 
